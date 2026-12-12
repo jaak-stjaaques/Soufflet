@@ -1,0 +1,57 @@
+# The screenshots of docs/screenshots and the hub card: tests/run_host.sh tests/scripts/shots.txt (SOUFFLET)
+# boot 900, home 2500, home pulling 3000, reeds 3500, bellows 4000, hands 4500, env 5000, fx 5400, lfo 6000,
+# arp 7200, seq 10500, glo 11000, glo 2 11400
+# buttons: 0 OCT- 1 OCT+ 2 FX 3 SEL 4 ENV 5 LFO 6 EDIT 7 GLO 8 HOME 9 SAVE 10 ARP 11 SEQ 12 PLAY 13 REC
+# encoders: 0 SELECT 1 ALGORITHM 2..5 KNOB1..4 6 PRESETS
+# keys: bit 0 = F3; FIRST BREATH is a melodeon in C: key 1 the C chord, key 7 E3, key 11 C4, key 14 G4.
+# BELLOWS SEL for the HOME shots (SEL turns it: pushing, then pulling), BEAT for the BELLOWS page
+900 shot
+950 enc 4 3
+1000 keys 0x4882
+2500 shot
+2600 btn 3
+3000 shot
+3100 btn 6
+3500 shot
+3520 btn 8
+3540 enc 4 -2
+3600 btn 6
+3650 btn 6
+4000 shot
+4100 btn 6
+4500 shot
+4600 btn 4
+5000 shot
+5100 btn 2
+5400 shot
+5500 btn 5
+5600 btn 5
+5700 enc 4 10
+6000 shot
+6050 keys 0
+6100 btn 10
+6200 btn 10
+6300 keys 0x4880
+7200 shot
+7300 keys 0
+7400 btn 10
+7500 btn 10
+7600 btn 13
+7700 keys 0x800
+7800 keys 0
+7900 keys 0x4000
+8000 keys 0
+8100 btn 3
+8200 keys 0x80000
+8300 keys 0
+8400 keys 0x1000
+8500 keys 0
+8600 btn 13
+8700 btn 12
+10500 shot
+10600 btn 12
+10700 btn 7
+11000 shot
+11100 btn 7
+11400 shot
+11500 end

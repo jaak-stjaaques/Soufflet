@@ -1,0 +1,12 @@
+{
+  "what": "A synth played like a bisonoric bellows instrument (diatonic accordion, concertina, harmonica), not sounding like one: every key has two notes, one pushing, one pulling. Limited air: the more notes, the faster it runs out, the notes sag until the bellows turns. It turns for you: when the air runs out, on a beat, by a knob, by hand or by the LFO, so held chords flip between two harmonies on their own. 7 instruments and their tunings (melodeon, club, trikitixa, Schwyzerorgeli, Anglo concertina, harmonica, bandoneon), three engines (free reed, cupped harmonica, breath), musette reeds, a scale at the end you can switch off.",
+  "kinds": [
+    "synth",
+    "experimental"
+  ],
+  "play": "https://joakimeriksson.github.io/fm1-emu/",
+  "cheat": "https://github.com/jaak-stjaaques/Soufflet/blob/main/docs/OPERATOR-MANUAL.md",
+  "image": "docs/fmhub-card.png",
+  "color": "#E47A5C",
+  "sounds": "presets"
+}
