@@ -503,7 +503,7 @@ static inline int32_t allpass(uint32_t i, int32_t x)
 /* ================================================================================================ the block */
 static int32_t out_dc[2], lim_env;
 static int32_t click_lp1, click_lp2, wz_lp, wz_lp2;
-static uint32_t click_rnd = 0x7F4A7C15u, wz_rnd = 0x51A11u;
+static uint32_t click_rnd = 0x7F4A7C15u, wz_rnd = 334353u;
 
 static void soufflet_block(int32_t *out, uint32_t frames)
 {
