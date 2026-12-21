@@ -69,9 +69,7 @@ x = (240 * S - total) / 2
 for i, (ch, w) in enumerate(zip(text, widths)):
     d.text((x, 162 * S), ch, font=font, fill=INK)
     x += w + gap
-small = ImageFont.truetype(str(root / "assets/fonts/IBMPlexMono-Medium.ttf"), 9 * S)
-sub = "PUSH ONE NOTE  PULL ANOTHER"
-d.text(((240 * S - d.textlength(sub, font=small)) / 2, 195 * S), sub, font=small, fill=mix(PUSH, 0.9))
+# (no line under the name: the logo, the name, the version)
 
 image = img.resize((240, 240), Image.LANCZOS)
 image = image.quantize(colors=96, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).convert("RGB")

@@ -13,3 +13,4 @@
   PURE, CONCERT; a reverb and a tempo echo; an LFO (SHAKE, PITCH, TIMBRE, BEATING).
 - 8 sounds: FIRST BREATH, BAYOU WALTZ, KITCHEN SESSION, PANDERO, ALPINE PASS, MORRIS SIDE, FRONT PORCH, MILONGA FOG.
 - Fewer voices at once, rather than a crackle, if the chip ever runs short of time.
+- The boot screen: the logo, the name and the version, no line under the name.
